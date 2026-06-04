@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: BoxSplash
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 21300000, guid: d85e88e577364374ba1c23cbbd6cee57, type: 3}
+  - {fileID: 21300000, guid: 5b8b92b79f6d7b243b7cf2e80ee685f0, type: 3}
+  - {fileID: 21300000, guid: 353859ab006901d42ade2bcde7ada6d6, type: 3}
+  - {fileID: 21300000, guid: b95929f3a38654d4c8593cfeb6c19544, type: 3}
+  - {fileID: 21300000, guid: bf8872bf89b7499418aab8c9f682a20f, type: 3}
+  - {fileID: 21300000, guid: e43c61c073848704a84dec244c235744, type: 3}
+  - {fileID: 21300000, guid: 6be5854efff2c7e4a8720d1339250b4e, type: 3}
+  m_MinSpeed: 1
+  m_MaxSpeed: 1
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0
